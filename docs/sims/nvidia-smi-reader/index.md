@@ -1,7 +1,7 @@
 ---
 title: "nvidia-smi Output Reader"
 description: "Read six outlined fields of an nvidia-smi listing and choose what each one reports."
-image: /sims/nvidia-smi-reader/nvidia-smi-reader.png
+image: sims/nvidia-smi-reader/nvidia-smi-reader.png
 og:image: /sims/nvidia-smi-reader/nvidia-smi-reader.png
 twitter:image: /sims/nvidia-smi-reader/nvidia-smi-reader.png
 social:

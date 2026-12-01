@@ -1,7 +1,7 @@
 ---
 title: "Local Versus Cloud Break-Even Explorer"
 description: "Calculate the volume at which a local machine costs the same as a per-book alternative, decide whether one unit can reach it, then explore."
-image: /sims/local-break-even-explorer/local-break-even-explorer.png
+image: sims/local-break-even-explorer/local-break-even-explorer.png
 og:image: /sims/local-break-even-explorer/local-break-even-explorer.png
 twitter:image: /sims/local-break-even-explorer/local-break-even-explorer.png
 social:

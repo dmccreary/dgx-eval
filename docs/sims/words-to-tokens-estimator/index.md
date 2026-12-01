@@ -1,7 +1,7 @@
 ---
 title: "Words to Tokens Estimator"
 description: "Estimate the token count of six documents from their word counts and decide whether each fits a context window with a 2,000-token reply."
-image: /sims/words-to-tokens-estimator/words-to-tokens-estimator.png
+image: sims/words-to-tokens-estimator/words-to-tokens-estimator.png
 og:image: /sims/words-to-tokens-estimator/words-to-tokens-estimator.png
 twitter:image: /sims/words-to-tokens-estimator/words-to-tokens-estimator.png
 social:

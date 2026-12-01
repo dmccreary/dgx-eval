@@ -1,7 +1,7 @@
 ---
 title: "Hardware Finding to Setup Branch Matcher"
 description: "Match six hardware probe findings to the setup branch each one triggers."
-image: /sims/hardware-branch-matcher/hardware-branch-matcher.png
+image: sims/hardware-branch-matcher/hardware-branch-matcher.png
 og:image: /sims/hardware-branch-matcher/hardware-branch-matcher.png
 twitter:image: /sims/hardware-branch-matcher/hardware-branch-matcher.png
 social:

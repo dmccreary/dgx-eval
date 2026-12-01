@@ -1,7 +1,7 @@
 ---
 title: "CIS Calculator"
 description: "Calculate the concept impact score of six concepts in a small dependency graph, starting from the concepts nothing depends on."
-image: /sims/cis-calculator/cis-calculator.png
+image: sims/cis-calculator/cis-calculator.png
 og:image: /sims/cis-calculator/cis-calculator.png
 twitter:image: /sims/cis-calculator/cis-calculator.png
 social:

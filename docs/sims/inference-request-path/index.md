@@ -1,7 +1,7 @@
 ---
 title: "Inference Request Path"
 description: "Open the six stages of a chat completion request, then find the stage responsible for each of four described events."
-image: /sims/inference-request-path/inference-request-path.png
+image: sims/inference-request-path/inference-request-path.png
 og:image: /sims/inference-request-path/inference-request-path.png
 twitter:image: /sims/inference-request-path/inference-request-path.png
 social:

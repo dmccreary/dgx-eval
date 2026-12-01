@@ -1,7 +1,7 @@
 ---
 title: "Local, Cloud, or Hybrid Chooser"
 description: "Recommend local, cloud, or hybrid deployment for six scenarios and name the one constraint that decides each."
-image: /sims/local-cloud-hybrid-chooser/local-cloud-hybrid-chooser.png
+image: sims/local-cloud-hybrid-chooser/local-cloud-hybrid-chooser.png
 og:image: /sims/local-cloud-hybrid-chooser/local-cloud-hybrid-chooser.png
 twitter:image: /sims/local-cloud-hybrid-chooser/local-cloud-hybrid-chooser.png
 social:

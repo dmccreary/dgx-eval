@@ -1,7 +1,7 @@
 ---
 title: "Data Egress Trace Classifier"
 description: "Decide where the data in each of eight flows ends up: on the DGX, on the evaluator's own machine, or with a third party."
-image: /sims/egress-trace-classifier/egress-trace-classifier.png
+image: sims/egress-trace-classifier/egress-trace-classifier.png
 og:image: /sims/egress-trace-classifier/egress-trace-classifier.png
 twitter:image: /sims/egress-trace-classifier/egress-trace-classifier.png
 social:

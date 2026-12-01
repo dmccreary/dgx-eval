@@ -1,7 +1,7 @@
 ---
 title: "Five Tiers of Textbook Generation"
 description: "See the five tiers that turn one course description into a whole intelligent textbook, then check which tier does what."
-image: /sims/textbook-generation-tiers/textbook-generation-tiers.png
+image: sims/textbook-generation-tiers/textbook-generation-tiers.png
 og:image: /sims/textbook-generation-tiers/textbook-generation-tiers.png
 twitter:image: /sims/textbook-generation-tiers/textbook-generation-tiers.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: "Benchmark Stage Pipeline"
 description: "Open the seven elements of the three-stage benchmark pipeline, then answer four questions about what starts from what."
-image: /sims/benchmark-stage-pipeline/benchmark-stage-pipeline.png
+image: sims/benchmark-stage-pipeline/benchmark-stage-pipeline.png
 og:image: /sims/benchmark-stage-pipeline/benchmark-stage-pipeline.png
 twitter:image: /sims/benchmark-stage-pipeline/benchmark-stage-pipeline.png
 social:

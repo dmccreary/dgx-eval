@@ -1,7 +1,7 @@
 ---
 title: "Evaluation Design Flaw Finder"
 description: "Read a described comparison of a local and a cloud model, then judge eight statements about it as a flaw or not a flaw."
-image: /sims/design-flaw-finder/design-flaw-finder.png
+image: sims/design-flaw-finder/design-flaw-finder.png
 og:image: /sims/design-flaw-finder/design-flaw-finder.png
 twitter:image: /sims/design-flaw-finder/design-flaw-finder.png
 social:

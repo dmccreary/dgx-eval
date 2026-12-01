@@ -1,7 +1,7 @@
 ---
 title: "SKILL.md Anatomy"
 description: "Find the part of a skill folder that answers each of six questions about how a harness uses a skill."
-image: /sims/skill-md-anatomy/skill-md-anatomy.png
+image: sims/skill-md-anatomy/skill-md-anatomy.png
 og:image: /sims/skill-md-anatomy/skill-md-anatomy.png
 twitter:image: /sims/skill-md-anatomy/skill-md-anatomy.png
 social:

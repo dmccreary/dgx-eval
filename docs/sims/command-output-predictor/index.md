@@ -1,7 +1,7 @@
 ---
 title: "Command Output Predictor"
 description: "Predict what five shell commands print, in order, against a small practice directory, and watch the working directory carry over."
-image: /sims/command-output-predictor/command-output-predictor.png
+image: sims/command-output-predictor/command-output-predictor.png
 og:image: /sims/command-output-predictor/command-output-predictor.png
 twitter:image: /sims/command-output-predictor/command-output-predictor.png
 social:

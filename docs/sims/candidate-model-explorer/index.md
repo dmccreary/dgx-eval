@@ -1,7 +1,7 @@
 ---
 title: "Candidate Model Explorer"
 description: "Compare ten candidate models on a bubble chart of parameter count, generation speed, and download size, then answer five questions."
-image: /sims/candidate-model-explorer/candidate-model-explorer.png
+image: sims/candidate-model-explorer/candidate-model-explorer.png
 og:image: /sims/candidate-model-explorer/candidate-model-explorer.png
 twitter:image: /sims/candidate-model-explorer/candidate-model-explorer.png
 social:

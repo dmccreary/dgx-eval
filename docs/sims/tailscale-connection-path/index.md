@@ -1,7 +1,7 @@
 ---
 title: "Tailscale Connection Path"
 description: "Step through how two devices behind home routers build an encrypted connection, then predict paths and sort messages by plane."
-image: /sims/tailscale-connection-path/tailscale-connection-path.png
+image: sims/tailscale-connection-path/tailscale-connection-path.png
 og:image: /sims/tailscale-connection-path/tailscale-connection-path.png
 twitter:image: /sims/tailscale-connection-path/tailscale-connection-path.png
 social:

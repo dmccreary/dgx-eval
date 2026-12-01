@@ -1,7 +1,7 @@
 ---
 title: "Cost per Textbook Calculator"
 description: "Calculate what one generated textbook costs on an owned machine and what it must sell for at a stated margin, then explore five inputs."
-image: /sims/cost-per-textbook-calculator/cost-per-textbook-calculator.png
+image: sims/cost-per-textbook-calculator/cost-per-textbook-calculator.png
 og:image: /sims/cost-per-textbook-calculator/cost-per-textbook-calculator.png
 twitter:image: /sims/cost-per-textbook-calculator/cost-per-textbook-calculator.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: "Structured Output Judge"
 description: "Judge whether each of six model replies is valid JSON in a required format, and name the defect in each invalid one."
-image: /sims/structured-output-judge/structured-output-judge.png
+image: sims/structured-output-judge/structured-output-judge.png
 og:image: /sims/structured-output-judge/structured-output-judge.png
 twitter:image: /sims/structured-output-judge/structured-output-judge.png
 social:

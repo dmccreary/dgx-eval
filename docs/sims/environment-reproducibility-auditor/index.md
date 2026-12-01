@@ -1,7 +1,7 @@
 ---
 title: "Environment Reproducibility Auditor"
 description: "Judge whether each of six environment specifications rebuilds the same software on a second machine, and name the reason when it does not."
-image: /sims/environment-reproducibility-auditor/environment-reproducibility-auditor.png
+image: sims/environment-reproducibility-auditor/environment-reproducibility-auditor.png
 og:image: /sims/environment-reproducibility-auditor/environment-reproducibility-auditor.png
 twitter:image: /sims/environment-reproducibility-auditor/environment-reproducibility-auditor.png
 social:

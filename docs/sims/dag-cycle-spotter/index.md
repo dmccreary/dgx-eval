@@ -1,7 +1,7 @@
 ---
 title: "DAG Cycle Spotter"
 description: "Inspect six small prerequisite graphs, decide which contain a cycle, and mark the concepts that lie on it."
-image: /sims/dag-cycle-spotter/dag-cycle-spotter.png
+image: sims/dag-cycle-spotter/dag-cycle-spotter.png
 og:image: /sims/dag-cycle-spotter/dag-cycle-spotter.png
 twitter:image: /sims/dag-cycle-spotter/dag-cycle-spotter.png
 social:

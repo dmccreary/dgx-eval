@@ -1,7 +1,7 @@
 ---
 title: "Tailscale Status Reader"
 description: "Read six sanitized lines of Tailscale status output and choose what each one means."
-image: /sims/tailscale-status-reader/tailscale-status-reader.png
+image: sims/tailscale-status-reader/tailscale-status-reader.png
 og:image: /sims/tailscale-status-reader/tailscale-status-reader.png
 twitter:image: /sims/tailscale-status-reader/tailscale-status-reader.png
 social:

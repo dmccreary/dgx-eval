@@ -1,7 +1,7 @@
 ---
 title: "Textbook Generation Pipeline Explorer"
 description: "Open the eight artifacts of the textbook pipeline, then check which artifacts each generated one is built from."
-image: /sims/textbook-pipeline-explorer/textbook-pipeline-explorer.png
+image: sims/textbook-pipeline-explorer/textbook-pipeline-explorer.png
 og:image: /sims/textbook-pipeline-explorer/textbook-pipeline-explorer.png
 twitter:image: /sims/textbook-pipeline-explorer/textbook-pipeline-explorer.png
 social:

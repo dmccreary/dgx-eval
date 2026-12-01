@@ -1,7 +1,7 @@
 ---
 title: "Three Kinds of DGX System"
 description: "Compare three kinds of DGX system in columns, with a drawing of each device in the first row, then select the kind that matches each of six descriptions."
-image: /sims/dgx-system-comparison/dgx-system-comparison.png
+image: sims/dgx-system-comparison/dgx-system-comparison.png
 og:image: /sims/dgx-system-comparison/dgx-system-comparison.png
 twitter:image: /sims/dgx-system-comparison/dgx-system-comparison.png
 social:

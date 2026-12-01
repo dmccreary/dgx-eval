@@ -1,7 +1,7 @@
 ---
 title: "Failure Diagnosis Chooser"
 description: "Attribute each of eight failed-run symptoms to its most likely cause from a list of eight."
-image: /sims/failure-diagnosis-chooser/failure-diagnosis-chooser.png
+image: sims/failure-diagnosis-chooser/failure-diagnosis-chooser.png
 og:image: /sims/failure-diagnosis-chooser/failure-diagnosis-chooser.png
 twitter:image: /sims/failure-diagnosis-chooser/failure-diagnosis-chooser.png
 social:

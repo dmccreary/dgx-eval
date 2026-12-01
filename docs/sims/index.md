@@ -1,7 +1,7 @@
 ---
 title: "List of MicroSims for DGX Evaluation for Textbook Generation"
 description: "A list of all the MicroSims used in the DGX Evaluation for Textbook Generation course"
-image: /sims/index-screen-image.png
+image: sims/index-screen-image.png
 og:image: /sims/index-screen-image.png
 hide:
     toc

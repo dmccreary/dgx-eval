@@ -1,7 +1,7 @@
 ---
 title: "Book Levels MicroSim"
 description: "Point at each step of a five-level staircase to compare the levels of intelligent textbooks, from static text to autonomous AI."
-image: /sims/book-levels/book-levels.png
+image: sims/book-levels/book-levels.png
 og:image: /sims/book-levels/book-levels.png
 twitter:image: /sims/book-levels/book-levels.png
 social:

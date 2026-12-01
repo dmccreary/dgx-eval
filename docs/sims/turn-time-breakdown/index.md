@@ -1,7 +1,7 @@
 ---
 title: "Agent Turn Time Breakdown"
 description: "Calculate the time of one agent turn from its tokens, speeds, and tool time, name the part that dominates, then explore five inputs."
-image: /sims/turn-time-breakdown/turn-time-breakdown.png
+image: sims/turn-time-breakdown/turn-time-breakdown.png
 og:image: /sims/turn-time-breakdown/turn-time-breakdown.png
 twitter:image: /sims/turn-time-breakdown/turn-time-breakdown.png
 social:

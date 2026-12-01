@@ -1,7 +1,7 @@
 ---
 title: "Endpoint Exposure Classifier"
 description: "Decide, for six configurations of a local model endpoint, whether a stated party can reach it."
-image: /sims/endpoint-exposure-classifier/endpoint-exposure-classifier.png
+image: sims/endpoint-exposure-classifier/endpoint-exposure-classifier.png
 og:image: /sims/endpoint-exposure-classifier/endpoint-exposure-classifier.png
 twitter:image: /sims/endpoint-exposure-classifier/endpoint-exposure-classifier.png
 social:

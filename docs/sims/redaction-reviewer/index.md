@@ -1,7 +1,7 @@
 ---
 title: "Redaction Reviewer"
 description: "Judge ten lines of captured output as safe to publish or in need of redaction, and name the category of detail to remove."
-image: /sims/redaction-reviewer/redaction-reviewer.png
+image: sims/redaction-reviewer/redaction-reviewer.png
 og:image: /sims/redaction-reviewer/redaction-reviewer.png
 twitter:image: /sims/redaction-reviewer/redaction-reviewer.png
 social:

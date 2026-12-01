@@ -1,7 +1,7 @@
 ---
 title: "Model Shortlist Filter"
 description: "Apply four selection criteria, in order, to eight candidate models and name the first criterion each excluded model fails."
-image: /sims/model-shortlist-filter/model-shortlist-filter.png
+image: sims/model-shortlist-filter/model-shortlist-filter.png
 og:image: /sims/model-shortlist-filter/model-shortlist-filter.png
 twitter:image: /sims/model-shortlist-filter/model-shortlist-filter.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: "Cost, Price, and Quality Sorter"
 description: "Label ten statements about generating a textbook as a cost, a price, or a quality, and see the reason for each."
-image: /sims/cost-price-quality-sorter/cost-price-quality-sorter.png
+image: sims/cost-price-quality-sorter/cost-price-quality-sorter.png
 og:image: /sims/cost-price-quality-sorter/cost-price-quality-sorter.png
 twitter:image: /sims/cost-price-quality-sorter/cost-price-quality-sorter.png
 social:

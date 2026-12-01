@@ -1,7 +1,7 @@
 ---
 title: "Agent Loop Stepper"
 description: "Step through the five phases of one agent turn, then choose what the harness does next in six situations."
-image: /sims/agent-loop-stepper/agent-loop-stepper.png
+image: sims/agent-loop-stepper/agent-loop-stepper.png
 og:image: /sims/agent-loop-stepper/agent-loop-stepper.png
 twitter:image: /sims/agent-loop-stepper/agent-loop-stepper.png
 social:

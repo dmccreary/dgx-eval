@@ -1,7 +1,7 @@
 ---
 title: "Model-Fit Calculator"
 description: "Calculate the memory a model needs from its parameter count, precision, and context length, state whether it fits, then explore seven inputs."
-image: /sims/model-fit-calculator/model-fit-calculator.png
+image: sims/model-fit-calculator/model-fit-calculator.png
 og:image: /sims/model-fit-calculator/model-fit-calculator.png
 twitter:image: /sims/model-fit-calculator/model-fit-calculator.png
 social:

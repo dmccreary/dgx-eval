@@ -1,7 +1,7 @@
 ---
 title: "Experiment Variable Role Sorter"
 description: "Assign each of ten items in a model-comparison experiment its role: independent, controlled, measured, or uncontrolled."
-image: /sims/variable-role-sorter/variable-role-sorter.png
+image: sims/variable-role-sorter/variable-role-sorter.png
 og:image: /sims/variable-role-sorter/variable-role-sorter.png
 twitter:image: /sims/variable-role-sorter/variable-role-sorter.png
 social:

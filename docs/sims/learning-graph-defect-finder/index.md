@@ -1,7 +1,7 @@
 ---
 title: "Learning Graph Defect Finder"
 description: "Examine a 16-concept dependency graph and flag the concepts that have one of four structural defects."
-image: /sims/learning-graph-defect-finder/learning-graph-defect-finder.png
+image: sims/learning-graph-defect-finder/learning-graph-defect-finder.png
 og:image: /sims/learning-graph-defect-finder/learning-graph-defect-finder.png
 twitter:image: /sims/learning-graph-defect-finder/learning-graph-defect-finder.png
 social:
