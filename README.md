@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/dgx-eval/)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
 [![Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/ibook-skills)
@@ -84,12 +85,14 @@ cd dgx-eval
 
 ### Install Dependencies
 
-This project uses MkDocs with the Material theme. Math is rendered in the
-browser with KaTeX, which the site loads from a CDN, so there is nothing else
-to install for the site itself.
+This project uses MkDocs with the Material theme. It also builds with
+[Zensical](https://zensical.org), the Rust-based successor to MkDocs from the
+same team. Math is rendered in the browser with KaTeX, which the site loads
+from a CDN, so there is nothing else to install for the site itself.
 
 ```bash
-pip install mkdocs mkdocs-material
+pip install mkdocs mkdocs-material   # the established builder
+pip install zensical                 # the new one
 ```
 
 ### Build and Serve Locally
@@ -99,23 +102,23 @@ files into errors:
 
 ```bash
 mkdocs build --strict
+zensical build -s
 ```
 
 Serve locally with live reload:
 
 ```bash
 mkdocs serve
+zensical serve
 ```
 
 Open your browser to `http://127.0.0.1:8000/dgx-eval/`.
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This builds the site and pushes it to the `gh-pages` branch.
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ### Using the Book
 
@@ -222,6 +225,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)**: Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)**: Beautiful, responsive theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[p5.js](https://p5js.org/)**: Creative coding library from NYU ITP
 - **[vis-network](https://visjs.org/)**: Network visualization library for learning graphs
 - **[Chart.js](https://www.chartjs.org/)**: Charting library for MicroSim plots
